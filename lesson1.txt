@@ -1,0 +1,35 @@
+
+How to run github code:
+
+1. Build/compile:
+g++ 01_first_program.cpp -o first_program
+
+2. Run:
+./first_program
+
+
+Think of it like this:
+YOUR CODE
+01_first_program.cpp
+       ↓
+   g++ compiles it
+       ↓
+YOUR PROGRAM
+first_program
+       ↓
+./first_program
+       ↓
+TERMINAL OUTPUT
+Hello COP3337
+
+TERMINAL SHORTCUTS
+Command	  What it does	                   Example
+pwd	     Shows where you are	           pwd
+ls	     Shows files/folders here	       ls
+cd	     Move into a folder	               cd project
+cd ..	 Go back one folder	               cd ..
+clear	 Clears the terminal	           clear
+mkdir	 Creates a folder	               mkdir homework
+touch	 Creates a file	                   touch test.cpp
+rm	     Deletes a file	                   rm test.cpp
+code .	  Opens current folder in VS Code	code 
