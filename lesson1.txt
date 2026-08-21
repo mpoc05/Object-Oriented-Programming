@@ -3,6 +3,9 @@ How to run github code:
 
 1. Build/compile:
 g++ 01_first_program.cpp -o first_program
+g++ <file_name (c++ source code)> - compile the program
+./<executable_file> - runs the program 
+.out 
 
 2. Run:
 ./first_program
@@ -26,10 +29,64 @@ TERMINAL SHORTCUTS
 Command	  What it does	                   Example
 pwd	       Shows where you are	                   pwd
 ls	        Shows files/folders here	            ls
-cd	        Move into a folder	                   cd project
+cd	        Change directory	                   cd project
 cd ..	        Go back one folder	                   cd ..
-clear	        Clears the terminal	                   clear
+clear	        Clears the terminal/goes to upper/parent directory
 mkdir	        Creates a folder	                   mkdir homework
 touch	        Creates a file	                   touch test.cpp
 rm	        Deletes a file	                   rm test.cpp
 code .	       Opens current folder in VS Code	     code 
+
+You are in the root folder and want to create a program that calculates BMI. 
+What commands would you use to create a folder for the project, enter it and create the source file?
+ mkdir BMI
+ cd BMI
+ code bmi.cpp
+
+ #include <iostream>
+ int main()
+
+ g++ bmi.cpp
+ ./a.out
+
+
+ Some of the special characters:
+
+ # pound sign - used in #include to denote a preprocessor directive
+ <> opening and losing angle brackets - encloses a library name when c
+
+
+ Programming Style and Documentation:
+ - Good programming style and appropriate documentation reduce the chance of errors and make programs easy to read
+       - appropriate comments and comment styles
+       - proper indentation and spacing
+
+
+Programming Errors:
+       Syntax (Compile) Errors
+              - Errors that are detected by the compiler.
+                Mistyping a keyword, omitting necessary punctuation, etc.
+       Runtime Errors
+              - Cause a program to terminate abnormally.
+                Wrong type of input
+
+
+Variables:
+Used to represent values that may be changed in the program
+
+
+Common Variable Types
+       - int: integer numbers (e.g., 42, -7)
+       - double: double-precision floating-point (e.g., 3.14159)
+       - 
+
+
+Operator Precedence
+       - C++
+
+
+Numeric Type Conversion
+       - Can you assign an integer value to a floating-point variable?
+         Yes
+       - Can you assign a floating-point value to an integer variable?
+
